@@ -1,0 +1,11 @@
+{
+  "path": "oman/national/caselaw",
+  "name": "Oman: case law",
+  "language": "ar",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "om/national/caselaw",
+  "coverage": "1,900 Supreme Court decisions (full judgments or published principles), one file and one commit each, dated the session day",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
